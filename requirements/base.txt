@@ -2,7 +2,7 @@
 #    uv pip compile --universal pyproject.toml -o requirements/base.txt
 anyio==4.16.0
     # via httpx
-certifi==2026.10.23
+certifi==2026.11.20
     # via
     #   httpcore
     #   httpx
@@ -14,9 +14,9 @@ h11==0.16.0
     # via httpcore
 httpcore==1.0.9
     # via httpx
-httpx==0.28.1
+httpx==0.29.0
     # via issueboard (pyproject.toml)
-idna==3.20
+idna==3.21
     # via
     #   anyio
     #   httpx
@@ -47,7 +47,7 @@ more-itertools==11.2.1
     # via
     #   jaraco-classes
     #   jaraco-functools
-platformdirs==4.14.5
+platformdirs==4.14.9
     # via textual
 pycparser==3.12 ; implementation_name != 'PyPy' and platform_python_implementation != 'PyPy' and sys_platform == 'linux'
     # via cffi
