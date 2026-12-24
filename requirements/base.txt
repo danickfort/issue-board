@@ -16,7 +16,7 @@ httpcore==1.0.9
     # via httpx
 httpx==0.29.0
     # via issueboard (pyproject.toml)
-idna==3.21
+idna==3.22
     # via
     #   anyio
     #   httpx
@@ -32,14 +32,14 @@ jeepney==0.9.0 ; sys_platform == 'linux'
     #   secretstorage
 keyring==25.7.0
     # via issueboard (pyproject.toml)
-linkify-it-py==2.2.0
+linkify-it-py==2.2.2
     # via markdown-it-py
-markdown-it-py==4.3.0
+markdown-it-py==4.4.0
     # via
     #   mdit-py-plugins
     #   rich
     #   textual
-mdit-py-plugins==0.7.0
+mdit-py-plugins==0.8.0
     # via textual
 mdurl==0.1.2
     # via markdown-it-py
@@ -47,7 +47,7 @@ more-itertools==11.2.1
     # via
     #   jaraco-classes
     #   jaraco-functools
-platformdirs==4.14.9
+platformdirs==4.16.0
     # via textual
 pycparser==3.12 ; implementation_name != 'PyPy' and platform_python_implementation != 'PyPy' and sys_platform == 'linux'
     # via cffi
