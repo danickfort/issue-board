@@ -8,7 +8,7 @@ certifi==2026.11.20
     #   httpx
 cffi==2.1.1 ; platform_python_implementation != 'PyPy' and sys_platform == 'linux'
     # via cryptography
-cryptography==50.0.2 ; sys_platform == 'linux'
+cryptography==51.0.1 ; sys_platform == 'linux'
     # via secretstorage
 h11==0.16.0
     # via httpcore
