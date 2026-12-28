@@ -32,7 +32,7 @@ jeepney==0.9.0 ; sys_platform == 'linux'
     #   secretstorage
 keyring==25.7.0
     # via issueboard (pyproject.toml)
-linkify-it-py==2.2.2
+linkify-it-py==2.2.3
     # via markdown-it-py
 markdown-it-py==4.4.0
     # via
@@ -51,7 +51,7 @@ platformdirs==4.16.0
     # via textual
 pycparser==3.12 ; implementation_name != 'PyPy' and platform_python_implementation != 'PyPy' and sys_platform == 'linux'
     # via cffi
-pygments==2.21.0
+pygments==2.21.1
     # via
     #   rich
     #   textual
